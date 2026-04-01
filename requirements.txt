@@ -1,0 +1,6 @@
+oracledb
+pandas
+openpyxl
+rich
+python-dotenv
+schedule
